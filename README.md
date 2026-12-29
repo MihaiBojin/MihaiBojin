@@ -6,7 +6,7 @@
 [![Medium](https://img.shields.io/badge/Medium-@mihaibojin-ffffff?style=flat&labelColor=0a0a0c)](https://mihaibojin.medium.com)
 [![Newsletter](https://img.shields.io/badge/Newsletter-Substack-ff6719?style=flat&labelColor=0a0a0c)](https://mihaibojin.substack.com)
 
-Keeping critical systems reliable, and growing the engineers who run them. Today that's **[Neon](https://neon.com/)**, the serverless Postgres platform Databricks acquired in 2025. Before that, I spent several years in **Google SRE** on [the world's largest rollout system](https://www.usenix.org/publications/loginonline/prodspec-and-annealing-intent-based-actuation-google-production) and on building [Ops Manager](https://www.mongodb.com/docs/ops-manager/current/) (MongoDB's private cloud platform), and improving the [Atlas Admin API](https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2/) experience. Earlier, at Salesforce, I built [monitoring tools](https://www.oreilly.com/videos/oscon-2017/9781491976227/9781491976227-video306601/) for the core app and spent a lot of time debugging [Apex](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_intro_what_is_apex.htm), Visualforce, and SOQL to untangle the gnarliest problems in customers' orgs.
+I keep critical systems reliable and grow the engineers behind them. I work on **[Lakebase/Neon](https://neon.com/)**, the serverless Postgres at Databricks. In **Google SRE**, I worked on [the world's largest rollout system](https://www.usenix.org/publications/loginonline/prodspec-and-annealing-intent-based-actuation-google-production). At MongoDB, I worked on [Ops Manager](https://www.mongodb.com/docs/ops-manager/current/), its private cloud platform, and improved the [Atlas Admin API](https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2/) experience. At Salesforce, I built [monitoring tools](https://www.oreilly.com/videos/oscon-2017/9781491976227/9781491976227-video306601/) for the core app and debugged [Apex](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_intro_what_is_apex.htm), Visualforce, and SOQL to untangle the gnarliest problems in customers' orgs.
 
 ### Building
 
@@ -19,4 +19,4 @@ Keeping critical systems reliable, and growing the engineers who run them. Today
 
 ### Writing
 
-[mihaibojin.com/blog](https://mihaibojin.com/blog) (also on [Medium](https://mihaibojin.medium.com)): system design, reliability, Go, Java, and how engineering teams actually work. [Subscribe via Substack](https://mihaibojin.substack.com).
+[mihaibojin.com/blog](https://mihaibojin.com/blog) (also on [Medium](https://mihaibojin.medium.com)): coding agents, reliability, system design, and tools like dotsecenv. [Subscribe via Substack](https://mihaibojin.substack.com).
